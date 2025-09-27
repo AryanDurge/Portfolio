@@ -1,26 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Ovo&display=swap');
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Define your theme customizations */
+@theme {
+  /* Colors */
+  --color-lightHover: #fcf4ff;
+  --color-darkHover: #2a004a;
+  --color-darkTheme: #11001F;
+
+  /* Fonts */
+  --font-Outfit: "Outfit", sans-serif;
+  --font-Ovo: "Ovo", serif;
+
+  /* Box Shadows */
+  --shadow-black: 4px 4px 0 #000;
+  --shadow-white: 4px 4px 0 #fff;
+
+  /* Grid Template Columns */
+  --grid-cols-auto: repeat(auto-fit, minmax(200px, 1fr));
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@variant dark (&:where(.dark, .dark *));
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* If you need equivalents for safelisted classes, create them manually */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .hover\:bg-lightHover:hover {
+    background-color: var(--color-lightHover);
+  }
+  .hover\:bg-darkHover:hover {
+    background-color: var(--color-darkHover);
+  }
+  .bg-darkTheme {
+    background-color: var(--color-darkTheme);
+  }
+  .grid-cols-auto {
+    grid-template-columns: var(--grid-cols-auto);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+
+@layer base {
+  body {
+    font-family: var(--font-Outfit);
+  }
+/* Forcefully adding the black colour */
+  /* .dark body {
+    background-color: var(--color-dark-theme);
+    color: white;
+  } */
 }

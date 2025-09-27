@@ -25,7 +25,7 @@ const About = ({isDarkMode}) => {
                   className="
                     border-[0.5px] border-gray-400 
                     rounded-xl p-6 cursor-pointer 
-                    bg-dark hover:bg-darkHover
+                    bg-dark
                     hover:-translate-y-1 
                     transition-all duration-500 hover:shadow-black dark:border-white dark:hover:shadow-white dark:hover:bg-darkHover/50
                   "

@@ -40,7 +40,7 @@ const Contact = ({isdarkMode}) => {
                 <motion.input type="text" placeholder='Enter Your name' required className='flex-1 p-3 outline-none border-[0.5px] border-gray-400 rounded-md bg-white dark:bg-darkHover/30 dark:border-white/90' name='name' initial={{x:-50,opacity:0}} whileInView={{x:0,opacity:1}} transition={{delay:1.1,duration:0.6}} />
                 <motion.input type="email" placeholder='Enter Your email' required className='flex-1 p-3 outline-none border-[0.5px] border-gray-400 rounded-md bg-white dark:bg-darkHover/30 dark:border-white/90' name='email' initial={{x:50,opacity:0}} whileInView={{x:0, opacity:1}} transition={{delay:1.2,duration:0.6}}/>
             </div>
-            <textarea rows={6} placeholder='Enter Your message' required className='w-full p-4 outline-none border-[0.5px] border-gray-400 rounded-md bg-darkHover/30 mb-6 dark:border-white/90' name='message'></textarea>
+            <textarea rows={6} placeholder='Enter Your message' required className='w-full p-4 outline-none border-[0.5px] border-gray-400 rounded-md mb-6 dark:border-white/90' name='message'></textarea>
             <button type='submit' className='py-3 px-8 w-max flex items-center justify-between gap-2 bg-black/80 text-white rounded-full mx-auto hover:bg-black duration-500 dark:bg-transparent dark:border-[0.5px] dark:hover:bg-darkHover'>Submit now <Image src={assets.right_arrow_white} alt="" className="w-4"/></button>
           <p className='mt-4'>{result}</p>
         </motion.form>
